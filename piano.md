@@ -10,6 +10,7 @@ History of piano pieces learnt.
 
 |    Composer     |              Piece              | Cat. Number  |   Key    | Page  |   Date   | Maintained |
 | --------------- | ------------------------------- | ------------ | -------- | :---: | :------: | :--------: |
+| C. Tournemire   | Cycle de Noël: Office 2, Mvt.5  | Op.55 No.2   | E Minor  |   1   | 24/11/26 |     *      |
 | F. Hensel       | Mélodie                         | Op.5 No.4    | B Major  |   2   | 02/11/26 |            |
 | F. Hensel       | Mélodie                         | Op.5 No.4    | B Major  |   1   | 21/10/26 |            |
 | D. Shostakovich | Fugue                           | Op.87 No.22  | G Minor  |   4   | 02/10/26 |     *      |
