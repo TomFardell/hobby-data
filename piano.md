@@ -10,6 +10,8 @@ History of piano pieces learnt.
 
 |    Composer     |              Piece              | Cat. Number  |   Key    | Page  |   Date   | Maintained |
 | --------------- | ------------------------------- | ------------ | -------- | :---: | :------: | :--------: |
+| C. Tournemire   | Cycle de Noël: Office 2, Mvt.5  | Op.55 No.2   | E Minor  |   3   | 30/12/26 |     *      |
+| C. Tournemire   | Cycle de Noël: Office 2, Mvt.5  | Op.55 No.2   | E Minor  |   2   | 21/12/26 |     *      |
 | C. Tournemire   | Cycle de Noël: Office 2, Mvt.5  | Op.55 No.2   | E Minor  |   1   | 24/11/26 |     *      |
 | F. Hensel       | Mélodie                         | Op.5 No.4    | B Major  |   2   | 02/11/26 |            |
 | F. Hensel       | Mélodie                         | Op.5 No.4    | B Major  |   1   | 21/10/26 |            |
@@ -27,10 +29,10 @@ History of piano pieces learnt.
 | F. Chopin       | Nocturne                        | Op.62 No.2   | E Major  |   3   | 17/04/26 |            |
 | F. Chopin       | Nocturne                        | Op.62 No.2   | E Major  |   2   | 08/04/26 |            |
 | F. Chopin       | Nocturne                        | Op.62 No.2   | E Major  |   1   | 31/03/26 |            |
-| J.S. Bach       | Fugue                           | BWV 849      | C# Minor |   4   | 21/03/26 |     *      |
-| J.S. Bach       | Fugue                           | BWV 849      | C# Minor |   3   | 14/03/26 |     *      |
-| J.S. Bach       | Fugue                           | BWV 849      | C# Minor |   2   | 28/02/26 |     *      |
-| J.S. Bach       | Fugue                           | BWV 849      | C# Minor |   1   | 19/02/26 |     *      |
+| J.S. Bach       | Fugue                           | BWV 849      | C# Minor |   4   | 21/03/26 |            |
+| J.S. Bach       | Fugue                           | BWV 849      | C# Minor |   3   | 14/03/26 |            |
+| J.S. Bach       | Fugue                           | BWV 849      | C# Minor |   2   | 28/02/26 |            |
+| J.S. Bach       | Fugue                           | BWV 849      | C# Minor |   1   | 19/02/26 |            |
 | R. Wagner       | Parsifal: Finale[^1]            | WWV 111      | Varies   |   3   | 04/02/26 |            |
 | R. Wagner       | Parsifal: Finale                | WWV 111      | Varies   |   2   | 22/01/26 |            |
 | R. Wagner       | Parsifal: Finale                | WWV 111      | Varies   |   1   | 14/01/26 |            |
@@ -46,13 +48,13 @@ History of piano pieces learnt.
 | D. Shostakovich | Prelude                         | Op.34 No.12  | G# Minor |   3   | 06/10/25 |            |
 | D. Shostakovich | Prelude                         | Op.34 No.12  | G# Minor |   2   | 30/09/25 |            |
 | D. Shostakovich | Prelude                         | Op.34 No.12  | G# Minor |   1   | 26/09/25 |            |
-| J.S. Bach       | Fugue                           | BWV 869      | B Minor  |   7   | 22/09/25 |     *      |
-| J.S. Bach       | Fugue                           | BWV 869      | B Minor  |   6   | 20/09/25 |     *      |
-| J.S. Bach       | Fugue                           | BWV 869      | B Minor  |   5   | 10/09/25 |     *      |
-| J.S. Bach       | Fugue                           | BWV 869      | B Minor  |   4   | 03/09/25 |     *      |
-| J.S. Bach       | Fugue                           | BWV 869      | B Minor  |   3   | 23/08/25 |     *      |
-| J.S. Bach       | Fugue                           | BWV 869      | B Minor  |   2   | 15/08/25 |     *      |
-| J.S. Bach       | Fugue                           | BWV 869      | B Minor  |   1   | 10/08/25 |     *      |
+| J.S. Bach       | Fugue                           | BWV 869      | B Minor  |   7   | 22/09/25 |            |
+| J.S. Bach       | Fugue                           | BWV 869      | B Minor  |   6   | 20/09/25 |            |
+| J.S. Bach       | Fugue                           | BWV 869      | B Minor  |   5   | 10/09/25 |            |
+| J.S. Bach       | Fugue                           | BWV 869      | B Minor  |   4   | 03/09/25 |            |
+| J.S. Bach       | Fugue                           | BWV 869      | B Minor  |   3   | 23/08/25 |            |
+| J.S. Bach       | Fugue                           | BWV 869      | B Minor  |   2   | 15/08/25 |            |
+| J.S. Bach       | Fugue                           | BWV 869      | B Minor  |   1   | 10/08/25 |            |
 | J.S. Bach       | Fugue                           | BWV 892      | B Major  |   4   | 07/08/25 |            |
 | J.S. Bach       | Fugue                           | BWV 892      | B Major  |   3   | 31/07/25 |            |
 | J.S. Bach       | Fugue                           | BWV 892      | B Major  |   2   | 08/07/25 |            |
